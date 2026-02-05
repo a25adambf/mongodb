@@ -1,0 +1,28 @@
+use domotica
+
+db.createCollection("mediciones")
+
+db.mediciones.insertMany([
+...     {
+...         "sensorId": 1,
+...         "ts(fecha)":ISODate("2026-01-22"),
+...         "tipo (“temp”, “hum”)": "hum",
+...         "valor": 34.5,
+...         "ubicación": "santiago"
+...     },
+...     {
+...         "sensorId": 2,
+...         "ts(fecha)":ISODate("2026-01-06"),
+...         "tipo (“temp”, “hum”)": "temp",
+...         "valor": 10,
+...         "ubicación": "santiago"
+...     },
+...     {
+...         "sensorId": 1,
+...         "ts(fecha)":ISODate("2026-01-10"),
+...         "tipo (“temp”, “hum”)": "hum",
+...         "valor": 45,
+...         "ubicación": "santiago"
+...     }
+... ])
+
